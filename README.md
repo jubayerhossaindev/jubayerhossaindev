@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Jubayer Hossain — developer profile banner" width="100%" />
-
 # Jubayer Hossain
 
 ### Software Developer · Developer Tooling · Backend Engineering
