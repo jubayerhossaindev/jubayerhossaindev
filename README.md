@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.jpg" alt="Jubayer Hossain — developer profile banner" width="100%" />
+<img src="assets/profile-banner.svg" alt="Jubayer Hossain — developer profile banner" width="100%" />
 
 # Jubayer Hossain
 
