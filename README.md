@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.gif" alt="Jubayer Hossain — animated developer banner" width="100%" />
+<img src="assets/profile-banner.jpg" alt="Jubayer Hossain — developer profile banner" width="100%" />
 
 # Jubayer Hossain
 
@@ -59,14 +59,6 @@ I build practical software across the **JavaScript and TypeScript ecosystem**, b
 <p>
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind,git,github,githubactions,docker,vscode&theme=dark" alt="React, Vite, Tailwind CSS, Git, GitHub, GitHub Actions, Docker, Visual Studio Code" />
 </p>
-
-## 🚀 Selected Work
-
-### [BanglaIME](https://github.com/jubayerhossaindev/banglaime)
-A native Windows Bangla input-method project built around C++23 and the Windows Text Services Framework.
-
-### [ESLint Formatter Crisp](https://www.npmjs.com/package/eslint-formatter-crisp)
-An ESLint formatter package focused on making lint output easier to read.
 
 ## 🧭 How I Work
 
